@@ -1,5 +1,7 @@
 # RhythmChartEditor 开发文档
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 用制谱器的桌面 CLI 读写 Arcaea 和 In Falsus 谱面、重载 VFX、调参和导出预览帧。支持 MCP 的客户端也可以调用这些功能，以及使用随包 SDK 编译 VFX。
 
 第一次用 Agent 时，先安装带 **复制 MCP 配置** 菜单的桌面包，再按接入指南完成一次示例读谱。 [安装、客户端配置和连接排查](docs/connect-agent.md)
@@ -42,3 +44,7 @@ arcaea-fanmade-editor chart slice \
 - 修改事件时，先查阅两个游戏的切片字段、ID 格式和原生语句。 [谱面切片与补丁](skill/references/chart-syntax.md)
 - 开发特效时，可查阅曲包目录、场景生命周期和抓帧方法。 [VFX 开发参考](skill/references/vfx-recipes.md)
 - 给支持 Skill 的客户端提供制谱器工具的使用流程和参考路径。 [Agent Skill](skill/SKILL.md)
+
+## 许可证
+
+本仓库采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)（`LicenseRef-MITNC-1.0`）。
